@@ -1,0 +1,18 @@
+CREATE TABLE employee (
+    id INTEGER PRIMARY KEY AUTOINCREMENT,
+    name TEXT,
+    role TEXT,
+    tier TEXT
+);
+
+CREATE TABLE salary_tier (
+    tier TEXT PRIMARY KEY,
+    basic INTEGER,
+    hra INTEGER,
+    allowances INTEGER
+);
+
+INSERT INTO employee (name, role, tier) VALUES
+('Ravi', 'Developer', 'Tier 1'),
+('Anita', 'Tester', 'Tier 2'),
+('Kumar', 'HR', 'Tier 3');
